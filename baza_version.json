@@ -1,7 +1,7 @@
 {
-  "version": "2026-11-17 23:36",
-  "date": "2026-11-17",
-  "count": 218,
-  "notes": "Aktualizacja pytań z kolorową kartą IC, dodano jedno pytanie",
+  "version": "2026-12-09 14:25",
+  "date": "2026-12-09",
+  "count": 235,
+  "notes": "Dodanie pytań z zakresu ruchowego (aktualizacja)",
   "url": "https://raw.githubusercontent.com/generatortestowkd/generator-kd/main/baza_zadan.json"
 }
